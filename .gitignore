@@ -1,0 +1,9 @@
+Engine/
+Wrappers/
+Runtimes/
+*.exe
+*.dll
+*.zip
+bin/
+obj/
+*.log
